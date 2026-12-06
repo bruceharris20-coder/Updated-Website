@@ -6,3 +6,5 @@ Visual enhancement: reused original September website industry illustrations; pr
 Visual upgrade: existing illustrative assets brightened; editorial image placements deduplicated. Homepage video simulates ambient background lighting from a still, not actual spinning reels or casino footage. Reduced-motion users receive a static image. Some duplicate image slots were removed because distinct approved photography was unavailable.
 
 Revision: Founder title and stronger localized simulated background illumination. No actual reel motion.
+
+Color refresh: entertainment-inspired shared CSS accents. Existing animation, imagery and content retained. Browser visual review pending. Preserve live CNAME when deploying.
