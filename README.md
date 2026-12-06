@@ -1,17 +1,4 @@
-# Ver-atex Corporate Website — Phase 4 Final
+# Ver-Atex website redesign
+Open index.html or deploy the contents to a static host. The homepage uses an externally hosted real photograph by Tyson Milanovich (Unsplash): https://unsplash.com/photos/people-walking-through-a-busy-casino-gaming-floor-4elLKgH875w . The image could not be downloaded or visually verified in this environment; internet access is required and local hosting of the licensed original is recommended before production. No generated imagery or executive portraits are included. Contact form opens email only. BI is described as in development; anomaly prototypes and planned features are distinguished. Review titles and public claims before deployment.
 
-A responsive static website built with HTML, CSS, and JavaScript.
-
-## Included
-- Ver-atex-branded home, opportunity, solutions, technology, industries, leadership, insights, and contact pages
-- Ver-atex surveillance-camera treatment
-- Leadership portraits aligned side-by-side in black suit jackets, white shirts, and no ties
-- Responsive navigation and mobile layouts
-- Pilot discussion contact form
-- No Cordis or Unity branding
-
-## Preview
-Open `index.html` in a browser.
-
-## Deployment
-The folder can be published to Firebase Hosting, GitHub Pages, Netlify, Vercel, or a standard web host.
+Visual enhancement: reused original September website industry illustrations; provenance as real photography is not verified. Executive biographies based on original leadership page and November announcement. No executive portraits included.
