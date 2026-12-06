@@ -8,3 +8,5 @@ Visual upgrade: existing illustrative assets brightened; editorial image placeme
 Revision: Founder title and stronger localized simulated background illumination. No actual reel motion.
 
 Color refresh: entertainment-inspired shared CSS accents. Existing animation, imagery and content retained. Browser visual review pending. Preserve live CNAME when deploying.
+
+Public intelligence update: Three responsive HTML/CSS graphics on Technology, Anomaly Detection and Business Intelligence. No original presentation images or internal architecture details added. Charts are illustrative only. Preserve existing CNAME on deployment.
